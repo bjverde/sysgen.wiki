@@ -1,0 +1,13 @@
+Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o caminho está no lugar certo.
+
+## o SysGen precisa do FormDin para funcionar !!
+1. Instale um servidor php. No windows recomendo o WAMP 3.1.3 ou superior
+1. procure utilizar PHP 7.1.x, o formDin funciona com PHP 5.6.X e 7.0.X. Com 7.2.x pode ter alguns erros.
+1. Baixe o formDin na url https://github.com/bjverde/formDin
+1. Siga o que está na imagem
+![Download do formDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen01.png)
+1. Agora é hora de Baixar o SysGen na url https://github.com/bjverde/sysgen
+1. Faça como no formDin. Clone or Download, depois Downlaod ZIP
+![Download do SysGen](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen02.png)
+1. Descompacte o formDin dentro do WWW do servidor PHP
+1. **Descompacte o SysGen dentro da mesma pasta que está o formDin**
