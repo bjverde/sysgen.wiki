@@ -19,7 +19,10 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 1. Se você fez tudo corretamente quando acessar a url http://localhost/formDin/sysgen/ vai aparecer
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen03.png)
 1. Todos os exemplos desse tutorial seguem o modelo_banco_exemplos que vem junto com o formDin. Execute o scripts SQL no MySQL.
-1. Informe os dados 
+1. Informe os dados. Antes de gerar a estrutura clique em testar a conexão. Depois é só seguir o que está na tela 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen04.png)
-1. Antes de gerar a estrutura clique em testar a conexão
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen05.png)
+![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen06.png)
+![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen07.png)
+![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen08.png)
+![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen09.png)
