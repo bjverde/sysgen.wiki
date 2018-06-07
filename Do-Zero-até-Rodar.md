@@ -22,7 +22,13 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 1. Informe os dados. Antes de gerar a estrutura clique em testar a conexão. Depois é só seguir o que está na tela 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen04.png)
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen05.png)
+1. **POR FAVOR não repare nas mensagens de erros**
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen06.png)
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen07.png)
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen08.png)
+
+## Está vivo !!! Vendo o resultado !!!
+1. Se você fez tudo ao acessar a url http://localhost/formDin/test
+1. Recomendo acessar o item acesso_menu 
+1. Repare que os diversos tipos de campos gerados, se são obrigatórios ou não
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen09.png)
