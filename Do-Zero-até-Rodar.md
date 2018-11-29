@@ -32,3 +32,5 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 1. Recomendo acessar o item acesso_menu 
 1. Repare nos diversos tipos de campos gerados, se são obrigatórios ou não.
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen09.png)
+
+Se ainda não conhece o formDin recomendo a leitura da tutorial ["Aprendendo formDin em etapas"](https://github.com/bjverde/formDin/wiki#aprendendo-formdin-em-etapas)
