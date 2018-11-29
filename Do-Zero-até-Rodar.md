@@ -30,5 +30,5 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 ## Está vivo !!! Vendo o resultado !!!
 1. Se você fez tudo ao acessar a url http://localhost/formDin/test
 1. Recomendo acessar o item acesso_menu 
-1. Repare que os diversos tipos de campos gerados, se são obrigatórios ou não
+1. Repare nos diversos tipos de campos gerados, se são obrigatórios ou não.
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen09.png)
