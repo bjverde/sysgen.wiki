@@ -18,7 +18,7 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 1. Suba o servidor web com PHP
 1. Se você fez tudo corretamente quando acessar a url http://localhost/formDin/sysgen/ vai aparecer
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen03.png)
-1. Todos os exemplos desse tutorial seguem o modelo_banco_exemplos que vem junto com o formDin. Execute o scripts SQL no MySQL.
+1. Todos os exemplos desse tutorial utiliza o MySQL, e os scripts estão na pasta [modelo_banco_exemplos](https://github.com/bjverde/formDin/tree/master/modelo_banco_exemplos) que vem junto com o formDin. Execute o scripts SQL no MySQL na ordem: [script_criacao_banco.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/script_criacao_banco.sql), [script_inclusao_dados.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/script_inclusao_dados.sql) e [script_usuario_banco.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/script_usuario_banco.sql)
 1. Informe os dados. Antes de gerar a estrutura clique em testar a conexão. Depois é só seguir o que está na tela 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen04.png)
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen05.png)
@@ -33,4 +33,4 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 1. Repare nos diversos tipos de campos gerados, se são obrigatórios ou não.
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen09.png)
 
-Se ainda não conhece o formDin recomendo a leitura da tutorial ["Aprendendo formDin em etapas"](https://github.com/bjverde/formDin/wiki#aprendendo-formdin-em-etapas)
+**Se ainda não conhece o formDin recomendo a leitura da tutorial ["Aprendendo formDin em etapas"](https://github.com/bjverde/formDin/wiki#aprendendo-formdin-em-etapas)**
