@@ -2,11 +2,30 @@
 
 O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde/formDin) gerando sistemas em [FormDin](https://github.com/bjverde/formDin) e/ou API Rest com Slim.
 
+Que gera o sistema partindo de banco de dados relacional.
+
 **Escreve menos, faça mais. Mas "Falar é fácil. Me mostre o código"!** 
+
+# Com quais bancos de dados o SysGen funciona ??
+
+* SQLlite
+* MySQL
+* SQL Server
+* PostgresSql
+* MariaDB
+
 
 # Como o SysGen funciona?
 
-O gerador de sistemas lê um banco de dados e gera uma tela crud para cada uma das tabelas montando o esqueleto do sistema. O código gerado é de fácil manutenção e modificação utilizando o como framework [FormDin](https://github.com/bjverde/formDin) para o novo sistema.
+Na versão v1.4.0 ou superior você escolhe o tipo de sistema que deseja gerar:
+
+* FormDin =  É um sistema Web padrão usando HTML + JS + CSS, tudo é feito utilizando o  [FormDin FrameWork](https://github.com/bjverde/formDin). Tem todas as operações de um CRUD com uma tela para cada tabela ou view.
+
+* REST = Criar todo backend REST usando Slim FrameWork. Nesse modo não tem tela é apenas API REST com JSON. Tem todas as operações de um CRUD com as URL para cada tabela ou view.
+
+* FormDin + REST = a combinação dos dois modos.
+
+Depois vc informa o SGBD O gerador de sistemas lê um banco de dados e gera uma tela crud para cada uma das tabelas montando o esqueleto do sistema. O código gerado é de fácil manutenção e modificação utilizando o como framework [FormDin](https://github.com/bjverde/formDin) para o novo sistema.
 
 * Reconhece o tipo de campo do banco é cria o campo equivalente no formDin
 * obrigatoriedade ou não
