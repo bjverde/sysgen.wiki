@@ -1,8 +1,6 @@
 # O que é o SysGen ?
 
-O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde/formDin) gerando sistemas em [FormDin](https://github.com/bjverde/formDin) e/ou API Rest com Slim.
-
-Que gera o sistema partindo de banco de dados relacional (SGBD).
+O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde/formDin) gerando sistemas em [FormDin](https://github.com/bjverde/formDin) e/ou API Rest com Slim. Gerando o sistema partindo de uma banco de dados relacional (SGBD).
 
 **Escreve menos, faça mais. Mas "Falar é fácil. Me mostre o código"!** 
 
