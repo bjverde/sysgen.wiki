@@ -2,7 +2,7 @@
 
 O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde/formDin) gerando sistemas em [FormDin](https://github.com/bjverde/formDin) e/ou API Rest com Slim.
 
-Que gera o sistema partindo de banco de dados relacional.
+Que gera o sistema partindo de banco de dados relacional (SGBD).
 
 **Escreve menos, faça mais. Mas "Falar é fácil. Me mostre o código"!** 
 
@@ -25,7 +25,13 @@ Na versão v1.4.0 ou superior você escolhe o tipo de sistema que deseja gerar:
 
 * FormDin + REST = a combinação dos dois modos.
 
-Depois vc informa o SGBD O gerador de sistemas lê um banco de dados e gera uma tela crud para cada uma das tabelas montando o esqueleto do sistema. O código gerado é de fácil manutenção e modificação utilizando o como framework [FormDin](https://github.com/bjverde/formDin) para o novo sistema.
+Depois vc informa o SGBD, usuário e senha. O SysGen lê os meta-dados do banco informado. Gerando o CRUD tela ou API REST. 
+
+![Esquema do SysGen](https://raw.githubusercontent.com/bjverde/sysgen/master/images/2-code-gen-database-first.png)
+
+# O que o SysGen Gera ??
+
+um banco de dados e gera uma tela crud para cada uma das tabelas montando o esqueleto do sistema. O código gerado é de fácil manutenção e modificação utilizando o como framework [FormDin](https://github.com/bjverde/formDin) para o novo sistema.
 
 * Reconhece o tipo de campo do banco é cria o campo equivalente no formDin
 * obrigatoriedade ou não
@@ -34,7 +40,6 @@ Depois vc informa o SGBD O gerador de sistemas lê um banco de dados e gera uma 
 
 Veja o tutorial [Do Zero até Rodar](https://github.com/bjverde/sysgen/wiki/Do-Zero-at%C3%A9-Rodar) que irá te ajudar com o sysGen
 
-![Esquema do SysGen](https://raw.githubusercontent.com/bjverde/sysgen/master/images/2-code-gen-database-first.png)
 
 
 [![SysGen](http://img.youtube.com/vi/GdPEt5H6l_Q/0.jpg)](http://www.youtube.com/watch?v=GdPEt5H6l_Q "SysGen vídeo no Youtube")
