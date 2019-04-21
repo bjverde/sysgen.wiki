@@ -1,6 +1,6 @@
 # O que é o SysGen ?
 
-O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde/formDin) gerando sistemas em [FormDin](https://github.com/bjverde/formDin) e/ou API Rest com Slim. Gerando o sistema partindo de uma banco de dados relacional (SGBD).
+O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde/formDin) gerando sistemas em [FormDin](https://github.com/bjverde/formDin) e/ou API Rest com Slim. Gera o sistema partindo de uma banco de dados relacional (SGBD).
 
 **Escreve menos, faça mais. Mas "Falar é fácil. Me mostre o código"!** 
 
@@ -8,10 +8,9 @@ O SysGen é um gerador de sistemas feito em [FormDin](https://github.com/bjverde
 
 * SQLlite
 * MySQL
+* MariaDB
 * SQL Server
 * PostgresSql
-* MariaDB
-
 
 # Como o SysGen funciona?
 
@@ -38,15 +37,11 @@ um banco de dados e gera uma tela crud para cada uma das tabelas montando o esqu
 
 Veja o tutorial [Do Zero até Rodar](https://github.com/bjverde/sysgen/wiki/Do-Zero-at%C3%A9-Rodar) que irá te ajudar com o sysGen
 
-
-
 [![SysGen](http://img.youtube.com/vi/GdPEt5H6l_Q/0.jpg)](http://www.youtube.com/watch?v=GdPEt5H6l_Q "SysGen vídeo no Youtube")
 
-## Funciona com o bancos
-* SQLlite
-* MySQL
-* SQL Server
-* PostGres
+# O código gerado utiliza ORM (Eloquent, Doctrine) ?
+
+**NÃO !!!** o SysGen não faz uso de ORM ! Todo código gerado é via SQL normal.
 
 ## Ferramentas semelhantes
 * https://www.scriptcase.com.br/
