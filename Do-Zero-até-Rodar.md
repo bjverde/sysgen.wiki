@@ -41,7 +41,7 @@ Abaixo Vídeo de apresentação do SysGen, 10 minutos. Mostrando tudo que tem de
 ## Está vivo !!! Vendo o resultado da API REST !!!
 1. Se você fez tudo ao acessar a url http://localhost/formDin/test/api
 1. Repare nos endpoints gerados e cada uma das operações
-![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen11.png)
+![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen12.png)
 
 
 **Se ainda não conhece o formDin recomendo a leitura da tutorial ["Aprendendo formDin em etapas"](https://github.com/bjverde/formDin/wiki#aprendendo-formdin-em-etapas)**
