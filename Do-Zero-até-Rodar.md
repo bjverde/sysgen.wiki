@@ -10,7 +10,7 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 1. Faça como no formDin. Clone or Download, depois Downlaod ZIP
 ![Download do SysGen](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen02.png)
 1. Descompacte o formDin dentro do WWW do servidor PHP
-1. **Descompacte o SysGen dentro da mesma pasta que está o formDin. DEVE ficar como na imagem abaixo**
+1. **Descompacte o SysGen dentro da mesma pasta que está o formDin. DEVE ficar como na imagem abaixo. NO LINUX o dono das pastas deve ser o servidor web.**
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen11.png)
 ![SysGen e ForDin 02](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen10.png)
 
