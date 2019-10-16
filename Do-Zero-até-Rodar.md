@@ -16,13 +16,14 @@ Se você está perdido e precisa de alguém que pegue na sua mão e te mostre o 
 
 ## Acesso o SysGen e gerando o esqueleto de novos sistemas !
 
-Abaixo Vídeo de apresentação do SysGen, 10 minutos. Mostrando tudo que tem desse ponto do tutorial para baixo
+As imagens desse tutorial são referentes a versão 1.6.1 do SysGen e podem ser um pouco diferentes da ultima versão. Porém a ideia principalmente não foi alterada. A imagem abaixo é um link para um vídeo de apresentação do SysGen, são 10 minutos. Mostrando tudo que tem nessa parte do tutorial.
+
 [![SysGen](http://img.youtube.com/vi/GdPEt5H6l_Q/0.jpg)](http://www.youtube.com/watch?v=GdPEt5H6l_Q "SysGen vídeo no Youtube")
 
 1. Suba o servidor web com PHP
 1. Se você fez tudo corretamente quando acessar a url http://localhost/formDin/sysgen/ vai aparecer
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen03.png)
-1. Todos os exemplos desse tutorial utiliza o MySQL, e os scripts estão na pasta [modelo_banco_exemplos](https://github.com/bjverde/formDin/tree/master/modelo_banco_exemplos) que vem junto com o formDin. Execute o scripts SQL no MySQL na ordem: [01_script_criacao_banco.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/01_script_criacao_banco.sql), [02_script_inclusao_dados.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/02_script_inclusao_dados.sql) e [03_script_usuario_banco.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/03_script_usuario_banco.sql)
+1. Todos os exemplos desse tutorial utiliza o MySQL, e os scripts estão na pasta [modelo_banco_exemplos](https://github.com/bjverde/formDin/tree/master/modelo_banco_exemplos) que vem junto com o formDin. Execute o scripts SQL no MySQL na ordem: [script_criacao_banco.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/script_criacao_banco.sql), [script_inclusao_dados.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/script_inclusao_dados.sql) e [script_usuario_banco.sql](https://github.com/bjverde/formDin/blob/master/modelo_banco_exemplos/script_usuario_banco.sql)
 1. Informe os dados. Antes de gerar a estrutura clique em testar a conexão. Depois é só seguir o que está na tela 
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen04.png)
 ![SysGen e ForDin](https://raw.githubusercontent.com/bjverde/sysgen/master/ajuda/sysgen05.png)
